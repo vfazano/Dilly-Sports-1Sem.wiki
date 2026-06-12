@@ -1,4 +1,4 @@
-# 🏠 Wiki Consolidada — Central de Manutenção 4.0 (SGM)
+# 🏠 Wiki — Central de Manutenção 4.0 (SGM)
 
 Bem-vindo à documentação unificada do **Sistema de Gerenciamento de Manutenção (SGM)** desenvolvido para a empresa **Dilly Sports** como parte do Projeto Integrador do 1º Semestre de ADS — SENAI.
 
