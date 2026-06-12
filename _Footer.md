@@ -1,635 +1,1159 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-section-id="n7shpo" data-start="208" data-end="260">📘 Wiki — Central de Manutenção 4.0 (Dilly Sports)</h1>
-<hr data-start="262" data-end="265">
-<h2 data-section-id="o43rom" data-start="267" data-end="284">🏢 Visão Geral</h2>
-<p data-start="286" data-end="452">A <strong data-start="288" data-end="317">Central de Manutenção 4.0</strong> é um sistema desenvolvido para otimizar a gestão de manutenção industrial da empresa Dilly Sports, permitindo controle completo sobre:</p>
-<ul data-start="454" data-end="537">
-<li data-section-id="1xyeati" data-start="454" data-end="478">
-Ordens de serviço (OS)
-</li>
-<li data-section-id="ntpctb" data-start="479" data-end="493">
-Equipamentos
-</li>
-<li data-section-id="1c7ns32" data-start="494" data-end="504">
-Técnicos
-</li>
-<li data-section-id="ulxz4a" data-start="505" data-end="518">
-Ferramentas
-</li>
-<li data-section-id="1sgtjdx" data-start="519" data-end="537">
-Estoque de peças
-</li>
-</ul>
-<p data-start="539" data-end="658">O sistema visa aumentar a eficiência operacional, reduzir tempo de parada e melhorar a rastreabilidade das manutenções.</p>
-<hr data-start="660" data-end="663">
-<h2 data-section-id="1j5uu33" data-start="665" data-end="690">🎯 Objetivo do Sistema</h2>
-<p data-start="692" data-end="716">Resolver problemas como:</p>
-<ul data-start="717" data-end="862">
-<li data-section-id="1hcl5vb" data-start="717" data-end="750">
-Falta de controle de manutenção
-</li>
-<li data-section-id="10whyl1" data-start="751" data-end="786">
-Dificuldade na gestão de técnicos
-</li>
-<li data-section-id="v5kizs" data-start="787" data-end="819">
-Perda de histórico de serviços
-</li>
-<li data-section-id="wqsn5f" data-start="820" data-end="862">
-Falta de controle de ferramentas e peças
-</li>
-</ul>
-<hr data-start="864" data-end="867">
-<h2 data-section-id="a0toc3" data-start="869" data-end="901">🧩 Funcionalidades Principais</h2>
-<h3 data-section-id="i4a0nb" data-start="903" data-end="937">🔧 Gestão de Ordens de Serviço</h3>
-<ul data-start="938" data-end="1051">
-<li data-section-id="ehzrf7" data-start="938" data-end="954">
-Abertura de OS
-</li>
-<li data-section-id="1vbq4wm" data-start="955" data-end="981">
-Acompanhamento de status
-</li>
-<li data-section-id="1r5tvgk" data-start="982" data-end="1016">
-Registro de causa raiz e solução
-</li>
-<li data-section-id="1bqpabn" data-start="1017" data-end="1051">
-Histórico completo de alterações
-</li>
-</ul>
-<hr data-start="1053" data-end="1056">
-<h3 data-section-id="dnizv6" data-start="1058" data-end="1094">👷 Gestão de Usuários e Técnicos</h3>
-<ul data-start="1095" data-end="1209">
-<li data-section-id="1s5ri2" data-start="1095" data-end="1143">
-Perfis:
-<ul data-start="1107" data-end="1143">
-<li data-section-id="ttgkkx" data-start="1107" data-end="1120">
-Solicitante
-</li>
-<li data-section-id="1j9svst" data-start="1123" data-end="1132">
-Técnico
-</li>
-<li data-section-id="1xgpesw" data-start="1135" data-end="1143">
-Gestor
-</li>
-</ul>
-</li>
-<li data-section-id="2kqh1x" data-start="1144" data-end="1179">
-Controle de especialidade e turno
-</li>
-<li data-section-id="1xqkbb7" data-start="1180" data-end="1209">
-Disponibilidade de técnicos
-</li>
-</ul>
-<hr data-start="1211" data-end="1214">
-<h3 data-section-id="42b9qg" data-start="1216" data-end="1245">🏭 Gestão de Equipamentos</h3>
-<ul data-start="1246" data-end="1318">
-<li data-section-id="ufxx47" data-start="1246" data-end="1266">
-Cadastro por setor
-</li>
-<li data-section-id="17mg7kw" data-start="1267" data-end="1292">
-Controle de criticidade
-</li>
-<li data-section-id="1kgzl8o" data-start="1293" data-end="1318">
-Histórico de manutenção
-</li>
-</ul>
-<hr data-start="1320" data-end="1323">
-<h3 data-section-id="1o7y4p5" data-start="1325" data-end="1355">🧰 Controle de Ferramentas</h3>
-<ul data-start="1356" data-end="1441">
-<li data-section-id="ockk6f" data-start="1356" data-end="1377">
-Controle de estoque
-</li>
-<li data-section-id="1ijwbiz" data-start="1378" data-end="1407">
-Empréstimos vinculados a OS
-</li>
-<li data-section-id="ya8x3" data-start="1408" data-end="1441">
-Rastreamento de uso por técnico
-</li>
-</ul>
-<hr data-start="1443" data-end="1446">
-<h3 data-section-id="p0vn5f" data-start="1448" data-end="1483">📦 Controle de Estoque de Peças</h3>
-<ul data-start="1484" data-end="1570">
-<li data-section-id="hlsntz" data-start="1484" data-end="1507">
-Quantidade disponível
-</li>
-<li data-section-id="1whckdd" data-start="1508" data-end="1524">
-Estoque mínimo
-</li>
-<li data-section-id="krhxft" data-start="1525" data-end="1570">
-Tipos de unidade (kg, litro, unidade, etc.)
-</li>
-</ul>
-<hr data-start="1572" data-end="1575">
-<h2 data-section-id="tuzyk2" data-start="1577" data-end="1611">🗄️ Estrutura do Banco de Dados</h2>
-<h3 data-section-id="cxh5jm" data-start="1613" data-end="1640">📌 Principais Entidades</h3>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Tabela | Descrição
--- | --
-setor | Áreas da empresa
-equipamento | Máquinas e equipamentos
-usuario | Usuários do sistema
-tecnico | Especialização dos técnicos
-ordem_servico | Registro principal de manutenção
-historico_os | Log de alterações
-ferramenta | Ferramentas disponíveis
-emprestimo_ferramenta | Controle de uso
-estoque_peca | Controle de peças
+# 🏠 Wiki Consolidada — Central de Manutenção 4.0 (SGM)
 
-</div></div>
-<hr data-start="2727" data-end="2730">
-<h2 data-section-id="3479b3" data-start="2732" data-end="2760">⚙️ Tecnologias Utilizadas</h2>
-<ul data-start="2762" data-end="2902">
-<li data-section-id="19v3tl5" data-start="2762" data-end="2796">
-<strong data-start="2764" data-end="2783">Banco de Dados:</strong> PostgreSQL
-</li>
-<li data-section-id="xb9q5c" data-start="2797" data-end="2832">
-<strong data-start="2799" data-end="2817">Versionamento:</strong> Git + GitHub
-</li>
-<li data-section-id="xp32ws" data-start="2833" data-end="2873">
-<strong data-start="2835" data-end="2849">Front-end:</strong> HTML, CSS, JavaScript
-</li>
-<li data-section-id="saxt0m" data-start="2874" data-end="2902">
-<strong data-start="2876" data-end="2890">Modelagem:</strong> UML / SQL
-</li>
-</ul>
-<hr data-start="2904" data-end="2907">
-<h2 data-section-id="14xbn9l" data-start="2909" data-end="2938">🚀 Como Executar o Projeto</h2>
-<h3 data-section-id="pncmit" data-start="2940" data-end="2965">1. Clonar repositório</h3>
-<pre class="overflow-visible! px-0!" data-start="2966" data-end="3057"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼk ͼy"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span class="ͼs">git</span><span> clone https://github.com/vfazano/Dilly-Sports_1Sem.git</span><br><span class="ͼs">cd</span><span> Dilly-Sports_1Sem</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<hr data-start="3059" data-end="3062">
-<h3 data-section-id="12zwht8" data-start="3064" data-end="3091">2. Criar banco de dados</h3>
-<pre class="overflow-visible! px-0!" data-start="3092" data-end="3130"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼk ͼy"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span class="ͼn">CREATE</span><span> DATABASE manutencao;</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<hr data-start="3132" data-end="3135">
-<h3 data-section-id="7fwjbn" data-start="3137" data-end="3163">3. Executar script SQL</h3>
-<pre class="overflow-visible! px-0!" data-start="3164" data-end="3226"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼk ͼy"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>psql </span><span class="ͼu">-U</span><span> postgres </span><span class="ͼu">-d</span><span> manutencao </span><span class="ͼu">-f</span><span> criarTabelas.sql</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<hr data-start="3228" data-end="3231">
-<h3 data-section-id="1flmbu5" data-start="3233" data-end="3255">4. Rodar o sistema</h3>
-<ul data-start="3256" data-end="3323">
-<li data-section-id="zjkmi1" data-start="3256" data-end="3292">
-Abrir arquivos HTML no navegador
-</li>
-<li data-section-id="ll3ag4" data-start="3293" data-end="3323">
-(ou backend se implementado)
-</li>
-</ul>
-<hr data-start="3325" data-end="3328">
-<h2 data-section-id="jb2q8j" data-start="3330" data-end="3363">📈 Possíveis Melhorias Futuras</h2>
-<ul data-start="3365" data-end="3496">
-<li data-section-id="1336ca5" data-start="3365" data-end="3394">
-API REST (Node.js / Python)
-</li>
-<li data-section-id="53xfd5" data-start="3395" data-end="3419">
-Dashboard com gráficos
-</li>
-<li data-section-id="3nlrzc" data-start="3420" data-end="3445">
-Sistema de notificações
-</li>
-<li data-section-id="1tnck5v" data-start="3446" data-end="3477">
-Integração com IoT (sensores)
-</li>
-<li data-section-id="1xyxt3y" data-start="3478" data-end="3496">
-Autenticação JWT
-</li>
-</ul>
-<hr data-start="3498" data-end="3501">
-<h2 data-section-id="1cjo89c" data-start="3503" data-end="3528">🧠 Conceitos Aplicados</h2>
-<ul data-start="3530" data-end="3638">
-<li data-section-id="ie44x0" data-start="3530" data-end="3554">
-Normalização (até 3FN)
-</li>
-<li data-section-id="skja8w" data-start="3555" data-end="3585">
-Integridade referencial (FK)
-</li>
-<li data-section-id="zwdi9y" data-start="3586" data-end="3615">
-Constraints (CHECK, UNIQUE)
-</li>
-<li data-section-id="85ejrp" data-start="3616" data-end="3638">
-Modelagem relacional
-</li>
-</ul>
-<hr data-start="3640" data-end="3643">
-<h2 data-section-id="1bksyzk" data-start="3645" data-end="3657">👥 Equipe</h2>
-<ul data-start="3659" data-end="3781">
-<li data-section-id="1obl0tm" data-start="3659" data-end="3692">
-Vitor Fazano — Banco de Dados
-</li>
-<li data-section-id="rag3y2" data-start="3693" data-end="3722">
-Gustavo Tucci — Front-End
-</li>
-<li data-section-id="39mc5t" data-start="3723" data-end="3751">
-Paulo Poppes — Front-End
-</li>
-<li data-section-id="15vboow" data-start="3752" data-end="3781">
-Samuel Cardia — Front-End
-</li>
-</ul>
-<hr data-start="3783" data-end="3786">
-<h2 data-section-id="64n3kj" data-start="3788" data-end="3803">📌 Conclusão</h2>
-<p data-start="3805" data-end="3976">Este projeto representa a aplicação prática de conceitos de banco de dados, desenvolvimento web e organização de sistemas, simulando um ambiente real de gestão industrial.</p><!--EndFragment-->
-<html>
-<body>
-<!--StartFragment--><h1 data-section-id="eulo7y" data-start="130" data-end="172">🗃️ Modelo Entidade-Relacionamento (MER)</h1>
-<p data-start="174" data-end="381">O Sistema de Gerenciamento de Manutenção (SGM) foi modelado utilizando o modelo relacional, garantindo integridade referencial, rastreabilidade das manutenções e controle completo de materiais e ferramentas.</p>
-<h2 data-section-id="1xb2msx" data-start="383" data-end="409">📌 Entidades Principais</h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Entidade | Função
--- | --
-usuarios | Cadastro dos colaboradores do sistema (Operador, Técnico, Almoxarife e Administrador).
-equipamentos | Cadastro dos ativos industriais que recebem manutenção.
-ordens_servico | Registro principal das solicitações e execuções de manutenção.
-requisicoes_materiais | Solicitações de peças e ferramentas realizadas pelos técnicos.
-itens_requisicao | Itens individuais vinculados às requisições.
-itens_almoxarifado | Controle de estoque de peças, ferramentas e materiais.
-controle_ferramental | Controle de empréstimo e devolução de ferramentas.
-entradas_estoque | Registro de entradas de materiais no almoxarifado.
-itens_entrada_estoque | Itens pertencentes a cada entrada de estoque.
-kits_padrao | Kits de ferramentas definidos pela engenharia.
-itens_composicao_kit | Composição dos kits padrão.
-maquinas | Cadastro auxiliar de máquinas e equipamentos industriais.
+Bem-vindo à documentação unificada do **Sistema de Gerenciamento de Manutenção (SGM)** desenvolvido para a empresa **Dilly Sports** como parte do Projeto Integrador do 1º Semestre de ADS — SENAI.
 
-</div></div>
-<hr data-start="1377" data-end="1380">
-<h1 data-section-id="htp45z" data-start="1382" data-end="1419">🔗 Relacionamentos e Cardinalidades</h1>
-<h3 data-section-id="4qz1pw" data-start="1421" data-end="1453">Usuários ↔ Ordens de Serviço</h3>
-<p data-start="1454" data-end="1487"><strong data-start="1454" data-end="1473">Relacionamento:</strong> ABRE / ASSUME</p>
-<ul data-start="1489" data-end="1592">
-<li data-section-id="rocu4h" data-start="1489" data-end="1538">
-Um usuário pode abrir várias Ordens de Serviço.
-</li>
-<li data-section-id="1xoj912" data-start="1539" data-end="1592">
-Uma Ordem de Serviço é aberta por um único usuário.
-</li>
-</ul>
-<p data-start="1594" data-end="1612"><strong data-start="1594" data-end="1612">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="1614" data-end="1668"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>USUARIOS (1,1) ------ (0,N) ORDENS_SERVICO</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="1670" data-end="1673">
-<h3 data-section-id="1t7u8k6" data-start="1675" data-end="1711">Equipamentos ↔ Ordens de Serviço</h3>
-<p data-start="1712" data-end="1740"><strong data-start="1712" data-end="1731">Relacionamento:</strong> PERTENCE</p>
-<ul data-start="1742" data-end="1854">
-<li data-section-id="nwqp2w" data-start="1742" data-end="1797">
-Um equipamento pode possuir várias Ordens de Serviço.
-</li>
-<li data-section-id="174xywg" data-start="1798" data-end="1854">
-Cada Ordem de Serviço pertence a um único equipamento.
-</li>
-</ul>
-<p data-start="1856" data-end="1874"><strong data-start="1856" data-end="1874">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="1876" data-end="1934"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>EQUIPAMENTOS (1,1) ------ (0,N) ORDENS_SERVICO</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="1936" data-end="1939">
-<h3 data-section-id="1gdpdmh" data-start="1941" data-end="1989">Ordens de Serviço ↔ Requisições de Materiais</h3>
-<p data-start="1990" data-end="2014"><strong data-start="1990" data-end="2009">Relacionamento:</strong> GERA</p>
-<ul data-start="2016" data-end="2098">
-<li data-section-id="1efzajo" data-start="2016" data-end="2055">
-Uma OS pode gerar várias requisições.
-</li>
-<li data-section-id="1oqvi3z" data-start="2056" data-end="2098">
-Cada requisição pertence a uma única OS.
-</li>
-</ul>
-<p data-start="2100" data-end="2118"><strong data-start="2100" data-end="2118">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2120" data-end="2187"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ORDENS_SERVICO (1,1) ------ (0,N) REQUISICOES_MATERIAIS</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="2189" data-end="2192">
-<h3 data-section-id="87dlr" data-start="2194" data-end="2233">Usuários ↔ Requisições de Materiais</h3>
-<p data-start="2234" data-end="2262"><strong data-start="2234" data-end="2253">Relacionamento:</strong> SOLICITA</p>
-<ul data-start="2264" data-end="2362">
-<li data-section-id="8fx4ut" data-start="2264" data-end="2310">
-Um técnico pode realizar várias requisições.
-</li>
-<li data-section-id="4abgxr" data-start="2311" data-end="2362">
-Cada requisição é realizada por um único técnico.
-</li>
-</ul>
-<p data-start="2364" data-end="2382"><strong data-start="2364" data-end="2382">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2384" data-end="2445"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>USUARIOS (1,1) ------ (0,N) REQUISICOES_MATERIAIS</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="2447" data-end="2450">
-<h3 data-section-id="1cdre2h" data-start="2452" data-end="2489">Requisições ↔ Itens de Requisição</h3>
-<p data-start="2490" data-end="2516"><strong data-start="2490" data-end="2509">Relacionamento:</strong> CONTÉM</p>
-<ul data-start="2518" data-end="2604">
-<li data-section-id="19x7yo6" data-start="2518" data-end="2559">
-Uma requisição possui um ou mais itens.
-</li>
-<li data-section-id="1drinl2" data-start="2560" data-end="2604">
-Cada item pertence a uma única requisição.
-</li>
-</ul>
-<p data-start="2606" data-end="2624"><strong data-start="2606" data-end="2624">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2626" data-end="2695"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>REQUISICOES_MATERIAIS (1,1) ------ (1,N) ITENS_REQUISICAO</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="2697" data-end="2700">
-<h3 data-section-id="c6lus8" data-start="2702" data-end="2749">Itens de Almoxarifado ↔ Itens de Requisição</h3>
-<p data-start="2750" data-end="2777"><strong data-start="2750" data-end="2769">Relacionamento:</strong> UTILIZA</p>
-<ul data-start="2779" data-end="2894">
-<li data-section-id="1ffcd66" data-start="2779" data-end="2831">
-Um item pode ser solicitado em várias requisições.
-</li>
-<li data-section-id="ngeyze" data-start="2832" data-end="2894">
-Um item de requisição refere-se a apenas um item do estoque.
-</li>
-</ul>
-<p data-start="2896" data-end="2914"><strong data-start="2896" data-end="2914">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2916" data-end="2982"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ITENS_ALMOXARIFADO (1,1) ------ (0,N) ITENS_REQUISICAO</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="2984" data-end="2987">
-<h3 data-section-id="z6xns9" data-start="2989" data-end="3027">Requisições ↔ Controle Ferramental</h3>
-<p data-start="3028" data-end="3060"><strong data-start="3028" data-end="3047">Relacionamento:</strong> GERA CAUTELA</p>
-<ul data-start="3062" data-end="3180">
-<li data-section-id="15o5lgi" data-start="3062" data-end="3125">
-Uma requisição aprovada pode gerar um registro de empréstimo.
-</li>
-<li data-section-id="1pozy8g" data-start="3126" data-end="3180">
-Um empréstimo está associado a uma única requisição.
-</li>
-</ul>
-<p data-start="3182" data-end="3200"><strong data-start="3182" data-end="3200">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="3202" data-end="3275"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>REQUISICOES_MATERIAIS (1,1) ------ (0,N) CONTROLE_FERRAMENTAL</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="3277" data-end="3280">
-<h3 data-section-id="e1tlbd" data-start="3282" data-end="3327">Itens Almoxarifado ↔ Controle Ferramental</h3>
-<p data-start="3328" data-end="3356"><strong data-start="3328" data-end="3347">Relacionamento:</strong> RASTREIA</p>
-<ul data-start="3358" data-end="3446">
-<li data-section-id="piqs1e" data-start="3358" data-end="3401">
-Um item pode ser emprestado várias vezes.
-</li>
-<li data-section-id="15zzygb" data-start="3402" data-end="3446">
-Cada empréstimo refere-se a um único item.
-</li>
-</ul>
-<p data-start="3448" data-end="3466"><strong data-start="3448" data-end="3466">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="3468" data-end="3538"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ITENS_ALMOXARIFADO (1,1) ------ (0,N) CONTROLE_FERRAMENTAL</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="3540" data-end="3543">
-<h3 data-section-id="1st7id" data-start="3545" data-end="3592">Entradas de Estoque ↔ Itens Entrada Estoque</h3>
-<p data-start="3593" data-end="3619"><strong data-start="3593" data-end="3612">Relacionamento:</strong> CONTÉM</p>
-<ul data-start="3621" data-end="3703">
-<li data-section-id="vs8ljg" data-start="3621" data-end="3661">
-Uma entrada pode possuir vários itens.
-</li>
-<li data-section-id="mey4v8" data-start="3662" data-end="3703">
-Cada item pertence a uma única entrada.
-</li>
-</ul>
-<p data-start="3705" data-end="3723"><strong data-start="3705" data-end="3723">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="3725" data-end="3794"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ENTRADAS_ESTOQUE (1,1) ------ (1,N) ITENS_ENTRADA_ESTOQUE</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="3796" data-end="3799">
-<h3 data-section-id="91cmja" data-start="3801" data-end="3847">Itens Almoxarifado ↔ Itens Entrada Estoque</h3>
-<p data-start="3848" data-end="3876"><strong data-start="3848" data-end="3867">Relacionamento:</strong> REGISTRA</p>
-<ul data-start="3878" data-end="3964">
-<li data-section-id="113jd7u" data-start="3878" data-end="3921">
-Um item pode aparecer em várias entradas.
-</li>
-<li data-section-id="u0cvwn" data-start="3922" data-end="3964">
-Cada registro refere-se a um único item.
-</li>
-</ul>
-<p data-start="3966" data-end="3984"><strong data-start="3966" data-end="3984">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="3986" data-end="4057"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ITENS_ALMOXARIFADO (1,1) ------ (0,N) ITENS_ENTRADA_ESTOQUE</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="4059" data-end="4062">
-<h3 data-section-id="1os63b4" data-start="4064" data-end="4102">Kits Padrão ↔ Itens Composição Kit</h3>
-<p data-start="4103" data-end="4129"><strong data-start="4103" data-end="4122">Relacionamento:</strong> COMPÕE</p>
-<ul data-start="4131" data-end="4211">
-<li data-section-id="kw7cvy" data-start="4131" data-end="4160">
-Um kit possui vários itens.
-</li>
-<li data-section-id="1oilge" data-start="4161" data-end="4211">
-Cada item da composição pertence a um único kit.
-</li>
-</ul>
-<p data-start="4213" data-end="4231"><strong data-start="4213" data-end="4231">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="4233" data-end="4296"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>KITS_PADRAO (1,1) ------ (1,N) ITENS_COMPOSICAO_KIT</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="4298" data-end="4301">
-<h3 data-section-id="1grj9ka" data-start="4303" data-end="4348">Itens Almoxarifado ↔ Itens Composição Kit</h3>
-<p data-start="4349" data-end="4378"><strong data-start="4349" data-end="4368">Relacionamento:</strong> FAZ PARTE</p>
-<ul data-start="4380" data-end="4479">
-<li data-section-id="45nmux" data-start="4380" data-end="4422">
-Um item pode fazer parte de vários kits.
-</li>
-<li data-section-id="1k0wwuh" data-start="4423" data-end="4479">
-Cada registro de composição refere-se a um único item.
-</li>
-</ul>
-<p data-start="4481" data-end="4499"><strong data-start="4481" data-end="4499">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="4501" data-end="4571"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ITENS_ALMOXARIFADO (1,1) ------ (0,N) ITENS_COMPOSICAO_KIT</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="4573" data-end="4576">
-<h1 data-section-id="ber656" data-start="4578" data-end="4600">📊 Regras de Negócio</h1>
-<h3 data-section-id="ugkvgt" data-start="4602" data-end="4627">RN01 - Abertura de OS</h3>
-<p data-start="4628" data-end="4688">Somente usuários autenticados podem abrir Ordens de Serviço.</p>
-<h3 data-section-id="i57z0e" data-start="4690" data-end="4726">RN02 - Associação de Equipamento</h3>
-<p data-start="4727" data-end="4801">Toda OS deve obrigatoriamente estar vinculada a um equipamento cadastrado.</p>
-<h3 data-section-id="1phsuor" data-start="4803" data-end="4833">RN03 - Controle de Estoque</h3>
-<p data-start="4834" data-end="4933">Não é permitido aprovar requisições cuja quantidade solicitada seja superior ao estoque disponível.</p>
-<h3 data-section-id="1u29kf9" data-start="4935" data-end="4970">RN04 - Devolução de Ferramental</h3>
-<p data-start="4971" data-end="5033">Toda ferramenta emprestada deve possuir registro de devolução.</p>
-<h3 data-section-id="1depvdp" data-start="5035" data-end="5062">RN05 - Baixa Automática</h3>
-<p data-start="5063" data-end="5154">Ao aprovar uma requisição, o sistema reduz automaticamente o saldo do item no almoxarifado.</p>
-<h3 data-section-id="4lm9td" data-start="5156" data-end="5190">RN06 - Histórico de Manutenção</h3>
-<p data-start="5191" data-end="5270">Toda OS concluída gera automaticamente um registro de histórico do equipamento.</p>
-<h3 data-section-id="chf9qx" data-start="5272" data-end="5300">RN07 - Kits Padronizados</h3>
-<p data-start="5301" data-end="5371">Os kits devem possuir pelo menos um item cadastrado em sua composição.</p>
-<h3 data-section-id="tkhkdy" data-start="5373" data-end="5398">RN08 - Estoque Mínimo</h3>
-<p data-start="5399" data-end="5498">O sistema deve alertar quando a quantidade atual for menor ou igual à quantidade mínima cadastrada.</p>
-<h3 data-section-id="1qn8irs" data-start="5500" data-end="5541">RN09 - Fechamento de Ordem de Serviço</h3>
-<p data-start="5542" data-end="5620">Uma OS somente poderá ser encerrada após preenchimento do diagnóstico técnico.</p>
-<h3 data-section-id="1e3d2ji" data-start="5622" data-end="5648">RN10 - Rastreabilidade</h3>
-<p data-start="5649" data-end="5743">Todas as movimentações de materiais e ferramentas devem permanecer registradas para auditoria.</p><!--EndFragment-->
-</body>
-</html><html>
-<body>
-<!--StartFragment--><h1 data-section-id="eulo7y" data-start="130" data-end="172">🗃️ Modelo Entidade-Relacionamento (MER)</h1>
-<p data-start="174" data-end="381">O Sistema de Gerenciamento de Manutenção (SGM) foi modelado utilizando o modelo relacional, garantindo integridade referencial, rastreabilidade das manutenções e controle completo de materiais e ferramentas.</p>
-<h2 data-section-id="1xb2msx" data-start="383" data-end="409">📌 Entidades Principais</h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Entidade | Função
--- | --
-usuarios | Cadastro dos colaboradores do sistema (Operador, Técnico, Almoxarife e Administrador).
-equipamentos | Cadastro dos ativos industriais que recebem manutenção.
-ordens_servico | Registro principal das solicitações e execuções de manutenção.
-requisicoes_materiais | Solicitações de peças e ferramentas realizadas pelos técnicos.
-itens_requisicao | Itens individuais vinculados às requisições.
-itens_almoxarifado | Controle de estoque de peças, ferramentas e materiais.
-controle_ferramental | Controle de empréstimo e devolução de ferramentas.
-entradas_estoque | Registro de entradas de materiais no almoxarifado.
-itens_entrada_estoque | Itens pertencentes a cada entrada de estoque.
-kits_padrao | Kits de ferramentas definidos pela engenharia.
-itens_composicao_kit | Composição dos kits padrão.
-maquinas | Cadastro auxiliar de máquinas e equipamentos industriais.
+---
 
-</div></div>
-<hr data-start="1377" data-end="1380">
-<h1 data-section-id="htp45z" data-start="1382" data-end="1419">🔗 Relacionamentos e Cardinalidades</h1>
-<h3 data-section-id="4qz1pw" data-start="1421" data-end="1453">Usuários ↔ Ordens de Serviço</h3>
-<p data-start="1454" data-end="1487"><strong data-start="1454" data-end="1473">Relacionamento:</strong> ABRE / ASSUME</p>
-<ul data-start="1489" data-end="1592">
-<li data-section-id="rocu4h" data-start="1489" data-end="1538">
-Um usuário pode abrir várias Ordens de Serviço.
-</li>
-<li data-section-id="1xoj912" data-start="1539" data-end="1592">
-Uma Ordem de Serviço é aberta por um único usuário.
-</li>
-</ul>
-<p data-start="1594" data-end="1612"><strong data-start="1594" data-end="1612">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="1614" data-end="1668"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>USUARIOS (1,1) ------ (0,N) ORDENS_SERVICO</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="1670" data-end="1673">
-<h3 data-section-id="1t7u8k6" data-start="1675" data-end="1711">Equipamentos ↔ Ordens de Serviço</h3>
-<p data-start="1712" data-end="1740"><strong data-start="1712" data-end="1731">Relacionamento:</strong> PERTENCE</p>
-<ul data-start="1742" data-end="1854">
-<li data-section-id="nwqp2w" data-start="1742" data-end="1797">
-Um equipamento pode possuir várias Ordens de Serviço.
-</li>
-<li data-section-id="174xywg" data-start="1798" data-end="1854">
-Cada Ordem de Serviço pertence a um único equipamento.
-</li>
-</ul>
-<p data-start="1856" data-end="1874"><strong data-start="1856" data-end="1874">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="1876" data-end="1934"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>EQUIPAMENTOS (1,1) ------ (0,N) ORDENS_SERVICO</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="1936" data-end="1939">
-<h3 data-section-id="1gdpdmh" data-start="1941" data-end="1989">Ordens de Serviço ↔ Requisições de Materiais</h3>
-<p data-start="1990" data-end="2014"><strong data-start="1990" data-end="2009">Relacionamento:</strong> GERA</p>
-<ul data-start="2016" data-end="2098">
-<li data-section-id="1efzajo" data-start="2016" data-end="2055">
-Uma OS pode gerar várias requisições.
-</li>
-<li data-section-id="1oqvi3z" data-start="2056" data-end="2098">
-Cada requisição pertence a uma única OS.
-</li>
-</ul>
-<p data-start="2100" data-end="2118"><strong data-start="2100" data-end="2118">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2120" data-end="2187"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ORDENS_SERVICO (1,1) ------ (0,N) REQUISICOES_MATERIAIS</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="2189" data-end="2192">
-<h3 data-section-id="87dlr" data-start="2194" data-end="2233">Usuários ↔ Requisições de Materiais</h3>
-<p data-start="2234" data-end="2262"><strong data-start="2234" data-end="2253">Relacionamento:</strong> SOLICITA</p>
-<ul data-start="2264" data-end="2362">
-<li data-section-id="8fx4ut" data-start="2264" data-end="2310">
-Um técnico pode realizar várias requisições.
-</li>
-<li data-section-id="4abgxr" data-start="2311" data-end="2362">
-Cada requisição é realizada por um único técnico.
-</li>
-</ul>
-<p data-start="2364" data-end="2382"><strong data-start="2364" data-end="2382">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2384" data-end="2445"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>USUARIOS (1,1) ------ (0,N) REQUISICOES_MATERIAIS</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="2447" data-end="2450">
-<h3 data-section-id="1cdre2h" data-start="2452" data-end="2489">Requisições ↔ Itens de Requisição</h3>
-<p data-start="2490" data-end="2516"><strong data-start="2490" data-end="2509">Relacionamento:</strong> CONTÉM</p>
-<ul data-start="2518" data-end="2604">
-<li data-section-id="19x7yo6" data-start="2518" data-end="2559">
-Uma requisição possui um ou mais itens.
-</li>
-<li data-section-id="1drinl2" data-start="2560" data-end="2604">
-Cada item pertence a uma única requisição.
-</li>
-</ul>
-<p data-start="2606" data-end="2624"><strong data-start="2606" data-end="2624">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2626" data-end="2695"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>REQUISICOES_MATERIAIS (1,1) ------ (1,N) ITENS_REQUISICAO</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="2697" data-end="2700">
-<h3 data-section-id="c6lus8" data-start="2702" data-end="2749">Itens de Almoxarifado ↔ Itens de Requisição</h3>
-<p data-start="2750" data-end="2777"><strong data-start="2750" data-end="2769">Relacionamento:</strong> UTILIZA</p>
-<ul data-start="2779" data-end="2894">
-<li data-section-id="1ffcd66" data-start="2779" data-end="2831">
-Um item pode ser solicitado em várias requisições.
-</li>
-<li data-section-id="ngeyze" data-start="2832" data-end="2894">
-Um item de requisição refere-se a apenas um item do estoque.
-</li>
-</ul>
-<p data-start="2896" data-end="2914"><strong data-start="2896" data-end="2914">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="2916" data-end="2982"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ITENS_ALMOXARIFADO (1,1) ------ (0,N) ITENS_REQUISICAO</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="2984" data-end="2987">
-<h3 data-section-id="z6xns9" data-start="2989" data-end="3027">Requisições ↔ Controle Ferramental</h3>
-<p data-start="3028" data-end="3060"><strong data-start="3028" data-end="3047">Relacionamento:</strong> GERA CAUTELA</p>
-<ul data-start="3062" data-end="3180">
-<li data-section-id="15o5lgi" data-start="3062" data-end="3125">
-Uma requisição aprovada pode gerar um registro de empréstimo.
-</li>
-<li data-section-id="1pozy8g" data-start="3126" data-end="3180">
-Um empréstimo está associado a uma única requisição.
-</li>
-</ul>
-<p data-start="3182" data-end="3200"><strong data-start="3182" data-end="3200">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="3202" data-end="3275"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>REQUISICOES_MATERIAIS (1,1) ------ (0,N) CONTROLE_FERRAMENTAL</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="3277" data-end="3280">
-<h3 data-section-id="e1tlbd" data-start="3282" data-end="3327">Itens Almoxarifado ↔ Controle Ferramental</h3>
-<p data-start="3328" data-end="3356"><strong data-start="3328" data-end="3347">Relacionamento:</strong> RASTREIA</p>
-<ul data-start="3358" data-end="3446">
-<li data-section-id="piqs1e" data-start="3358" data-end="3401">
-Um item pode ser emprestado várias vezes.
-</li>
-<li data-section-id="15zzygb" data-start="3402" data-end="3446">
-Cada empréstimo refere-se a um único item.
-</li>
-</ul>
-<p data-start="3448" data-end="3466"><strong data-start="3448" data-end="3466">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="3468" data-end="3538"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ITENS_ALMOXARIFADO (1,1) ------ (0,N) CONTROLE_FERRAMENTAL</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="3540" data-end="3543">
-<h3 data-section-id="1st7id" data-start="3545" data-end="3592">Entradas de Estoque ↔ Itens Entrada Estoque</h3>
-<p data-start="3593" data-end="3619"><strong data-start="3593" data-end="3612">Relacionamento:</strong> CONTÉM</p>
-<ul data-start="3621" data-end="3703">
-<li data-section-id="vs8ljg" data-start="3621" data-end="3661">
-Uma entrada pode possuir vários itens.
-</li>
-<li data-section-id="mey4v8" data-start="3662" data-end="3703">
-Cada item pertence a uma única entrada.
-</li>
-</ul>
-<p data-start="3705" data-end="3723"><strong data-start="3705" data-end="3723">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="3725" data-end="3794"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ENTRADAS_ESTOQUE (1,1) ------ (1,N) ITENS_ENTRADA_ESTOQUE</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="3796" data-end="3799">
-<h3 data-section-id="91cmja" data-start="3801" data-end="3847">Itens Almoxarifado ↔ Itens Entrada Estoque</h3>
-<p data-start="3848" data-end="3876"><strong data-start="3848" data-end="3867">Relacionamento:</strong> REGISTRA</p>
-<ul data-start="3878" data-end="3964">
-<li data-section-id="113jd7u" data-start="3878" data-end="3921">
-Um item pode aparecer em várias entradas.
-</li>
-<li data-section-id="u0cvwn" data-start="3922" data-end="3964">
-Cada registro refere-se a um único item.
-</li>
-</ul>
-<p data-start="3966" data-end="3984"><strong data-start="3966" data-end="3984">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="3986" data-end="4057"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ITENS_ALMOXARIFADO (1,1) ------ (0,N) ITENS_ENTRADA_ESTOQUE</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="4059" data-end="4062">
-<h3 data-section-id="1os63b4" data-start="4064" data-end="4102">Kits Padrão ↔ Itens Composição Kit</h3>
-<p data-start="4103" data-end="4129"><strong data-start="4103" data-end="4122">Relacionamento:</strong> COMPÕE</p>
-<ul data-start="4131" data-end="4211">
-<li data-section-id="kw7cvy" data-start="4131" data-end="4160">
-Um kit possui vários itens.
-</li>
-<li data-section-id="1oilge" data-start="4161" data-end="4211">
-Cada item da composição pertence a um único kit.
-</li>
-</ul>
-<p data-start="4213" data-end="4231"><strong data-start="4213" data-end="4231">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="4233" data-end="4296"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>KITS_PADRAO (1,1) ------ (1,N) ITENS_COMPOSICAO_KIT</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="4298" data-end="4301">
-<h3 data-section-id="1grj9ka" data-start="4303" data-end="4348">Itens Almoxarifado ↔ Itens Composição Kit</h3>
-<p data-start="4349" data-end="4378"><strong data-start="4349" data-end="4368">Relacionamento:</strong> FAZ PARTE</p>
-<ul data-start="4380" data-end="4479">
-<li data-section-id="45nmux" data-start="4380" data-end="4422">
-Um item pode fazer parte de vários kits.
-</li>
-<li data-section-id="1k0wwuh" data-start="4423" data-end="4479">
-Cada registro de composição refere-se a um único item.
-</li>
-</ul>
-<p data-start="4481" data-end="4499"><strong data-start="4481" data-end="4499">Cardinalidade:</strong></p>
-<pre class="overflow-visible! px-0!" data-start="4501" data-end="4571"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>ITENS_ALMOXARIFADO (1,1) ------ (0,N) ITENS_COMPOSICAO_KIT</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
-<hr data-start="4573" data-end="4576">
-<h1 data-section-id="ber656" data-start="4578" data-end="4600">📊 Regras de Negócio</h1>
-<h3 data-section-id="ugkvgt" data-start="4602" data-end="4627">RN01 - Abertura de OS</h3>
-<p data-start="4628" data-end="4688">Somente usuários autenticados podem abrir Ordens de Serviço.</p>
-<h3 data-section-id="i57z0e" data-start="4690" data-end="4726">RN02 - Associação de Equipamento</h3>
-<p data-start="4727" data-end="4801">Toda OS deve obrigatoriamente estar vinculada a um equipamento cadastrado.</p>
-<h3 data-section-id="1phsuor" data-start="4803" data-end="4833">RN03 - Controle de Estoque</h3>
-<p data-start="4834" data-end="4933">Não é permitido aprovar requisições cuja quantidade solicitada seja superior ao estoque disponível.</p>
-<h3 data-section-id="1u29kf9" data-start="4935" data-end="4970">RN04 - Devolução de Ferramental</h3>
-<p data-start="4971" data-end="5033">Toda ferramenta emprestada deve possuir registro de devolução.</p>
-<h3 data-section-id="1depvdp" data-start="5035" data-end="5062">RN05 - Baixa Automática</h3>
-<p data-start="5063" data-end="5154">Ao aprovar uma requisição, o sistema reduz automaticamente o saldo do item no almoxarifado.</p>
-<h3 data-section-id="4lm9td" data-start="5156" data-end="5190">RN06 - Histórico de Manutenção</h3>
-<p data-start="5191" data-end="5270">Toda OS concluída gera automaticamente um registro de histórico do equipamento.</p>
-<h3 data-section-id="chf9qx" data-start="5272" data-end="5300">RN07 - Kits Padronizados</h3>
-<p data-start="5301" data-end="5371">Os kits devem possuir pelo menos um item cadastrado em sua composição.</p>
-<h3 data-section-id="tkhkdy" data-start="5373" data-end="5398">RN08 - Estoque Mínimo</h3>
-<p data-start="5399" data-end="5498">O sistema deve alertar quando a quantidade atual for menor ou igual à quantidade mínima cadastrada.</p>
-<h3 data-section-id="1qn8irs" data-start="5500" data-end="5541">RN09 - Fechamento de Ordem de Serviço</h3>
-<p data-start="5542" data-end="5620">Uma OS somente poderá ser encerrada após preenchimento do diagnóstico técnico.</p>
-<h3 data-section-id="1e3d2ji" data-start="5622" data-end="5648">RN10 - Rastreabilidade</h3>
-<p data-start="5649" data-end="5743">Todas as movimentações de materiais e ferramentas devem permanecer registradas para auditoria.</p><!--EndFragment-->
-</body>
-</html>
-</body>
-</html>
+## 📌 Sobre o Projeto
+
+O SGM é uma plataforma web que **centraliza e digitaliza** todo o ciclo de manutenção industrial, substituindo o processo manual e descentralizado por um fluxo organizado, rastreável e baseado em dados. O sistema foi projetado para atender quatro áreas da fábrica:
+
+- 🏭 **Operação Industrial** — Abertura de chamados pelo operador
+- 🔧 **Manutenção** — Execução e registro técnico das intervenções
+- 📦 **Almoxarifado** — Controle de estoque, materiais e ferramentas
+- 📊 **Administração** — Indicadores, auditoria e gestão de cadastros
+
+---
+
+## 📚 Índice da Wiki
+
+### Documentação Funcional
+
+| Seção | Descrição |
+| :--- | :--- |
+| [Manual do Usuário](#-manual-do-usuário) | Guia prático completo separado por perfil de acesso (Operador, Técnico, Almoxarife, Administrador) |
+
+### Documentação Técnica
+
+| Seção | Descrição |
+| :--- | :--- |
+| [Arquitetura e Dados](#-arquitetura-e-dados) | Arquitetura da aplicação, modelo de persistência (LocalStorage + PostgreSQL) e fluxograma de processos |
+| [Guia de Instalação](#-guia-de-instalação) | Passo a passo para configurar o ambiente de desenvolvimento e execução |
+
+### Documentos de Engenharia
+
+| Documento | Localização |
+| :--- | :--- |
+| [PRD — Product Requirements Document](../PRD.md) | Visão do produto, personas, escopo funcional, restrições e KPIs |
+| [Levantamento de Requisitos](../Levantamento_Requisitos.md) | Requisitos funcionais, não-funcionais, regras de negócio e matriz de permissões |
+| [Documentação do Banco de Dados](../../database/Documentacao-Banco.md) | Dicionário de dados, DDL, relacionamentos e consultas SQL |
+
+---
+
+## 🔄 Fluxo Resumido do Sistema
+
+```
+Operador                    Sistema                     Técnico
+   │                           │                           │
+   ├── Identifica falha ──────▶│                           │
+   ├── Abre OS ───────────────▶│── Calcula criticidade     │
+   │                           │── Salva OS (Aberta) ─────▶│
+   │                           │                           ├── Visualiza fila
+   │                           │                           ├── Assume OS
+   │                           │                           ├── Solicita materiais ──┐
+   │                           │                           │                        │
+   │                           │   Almoxarife ◀────────────┘                        │
+   │                           │      │                                             │
+   │                           │      ├── Libera materiais                          │
+   │                           │      ├── Gera cautela                              │
+   │                           │      └── Controla devoluções                       │
+   │                           │                           │                        │
+   │                           │                           ├── Finaliza manutenção  │
+   │                           │── Gera log automático ◀───┤                        │
+   │                           │                           │                        │
+   │   Administrador           │                           │                        │
+   │      │                    │                           │                        │
+   │      ├── Dashboard KPIs ◀─┤                           │                        │
+   │      ├── Histórico ◀──────┤                           │                        │
+   │      └── Gestão cadastros │                           │                        │
+```
+
+---
+
+## 👥 Equipe
+
+| Nome | GitHub | Função |
+| :--- | :--- | :--- |
+| Gustavo Tucci | [@GustavoTucci](https://github.com/GustavoTucci) | Front-End, Documentação |
+| Vitor Fazano | [@vfazano](https://github.com/vfazano) | Banco de Dados, Documentação |
+| Paulo Poppes | [@paulopoppes-hash](https://github.com/paulopoppes-hash) | Front-End |
+| Samuel Cardia | [@ScardiaSam34](https://github.com/ScardiaSam34) | Front-End |
+
+---
+
+## 🎓 Informações Acadêmicas
+
+- **Curso:** Análise e Desenvolvimento de Sistemas (ADS)
+- **Instituição:** SENAI
+- **Semestre:** 1º Semestre — 2026
+- **Empresa Parceira:** Dilly Sports — Brejo Santo, CE
+- **Vigência:** 02/03/2026 a 02/03/2028
+
+<div style="page-break-after: always;"></div>
+<br>
+
+---
+
+# 📖 Manual do Usuário
+
+## Sistema de Gerenciamento de Manutenção (SGM) — Central de Manutenção 4.0
+
+Este manual descreve as funcionalidades do SGM de forma prática, organizado pelos quatro perfis de acesso do sistema.
+
+---
+
+## Sumário
+
+- [1. Acesso ao Sistema (Login)](#1-acesso-ao-sistema-login)
+- [2. Perfil: Operador (Chão de Fábrica)](#2-perfil-operador-chão-de-fábrica)
+- [3. Perfil: Técnico de Manutenção](#3-perfil-técnico-de-manutenção)
+- [4. Perfil: Almoxarife (Estoque)](#4-perfil-almoxarife-estoque)
+- [5. Perfil: Administrador Geral](#5-perfil-administrador-geral)
+
+---
+
+## 1. Acesso ao Sistema (Login)
+
+**Tela:** `login.html`
+
+### Como acessar
+
+1. Abra o arquivo `login.html` no navegador.
+2. Na tela inicial, são exibidos **quatro cards de perfil**:
+   - 🛡️ Administrador
+   - 🔧 Técnico
+   - 📦 Almoxarifado
+   - 👤 Usuário (Operador)
+3. Clique no card correspondente ao seu perfil de acesso.
+4. Preencha o campo **Matrícula ou E-mail** e a **Senha**.
+5. Clique em **Entrar**.
+
+### Credenciais de teste
+
+| Perfil | Matrícula | Email | Senha |
+| :--- | :--- | :--- | :--- |
+| Administrador | 1001 | admin@fabrica.com | 123456 |
+| Técnico | 2001 | carlos@fabrica.com | senha123 |
+| Almoxarife | 3001 | marcos@fabrica.com | senha123 |
+| Operador | 4001 | wanderillo@fabrica.com | senha123 |
+
+> **Nota:** O botão **Voltar** (←) retorna à tela de seleção de perfil sem perder dados.
+
+---
+
+## 2. Perfil: Operador (Chão de Fábrica)
+
+O operador é o funcionário que opera máquinas nos setores produtivos. Suas telas permitem **abrir chamados** e **acompanhar o andamento**.
+
+---
+
+### 2.1 Abertura de Ordem de Serviço
+
+**Tela:** `Usuario/U_AberturaOS.html`
+
+Esta é a tela principal do operador, onde ele reporta problemas encontrados nas máquinas.
+
+#### Passo a passo
+
+1. **Selecionar Ativo/Equipamento:** Escolha a máquina com defeito na lista suspensa. Os equipamentos são identificados por uma **Tag** (ex: MQ-01) e nome descritivo.
+
+2. **Selecionar Setor:** O setor é preenchido automaticamente com base no equipamento selecionado (ex: Costura, Montagem, Corte).
+
+3. **Informar Tipo de Falha:** Selecione o tipo de problema identificado:
+   - Elétrica
+   - Mecânica
+   - Hidráulica
+   - Pneumática
+   - Outra
+
+4. **Informar Condição da Máquina:** Selecione o estado atual da máquina:
+   - **Parada Total** → Criticidade **Alta** (automática)
+   - **Funcionando com Restrição** → Criticidade **Média** (automática)
+   - **Operando com Ruído/Vibração** → Criticidade **Baixa** (automática)
+
+5. **Descrever o Problema:** Preencha o campo de texto livre com detalhes sobre o defeito observado.
+
+6. **Clique em "Abrir OS":** O sistema registra a OS com:
+   - Status: **Aberta**
+   - Data/hora: momento do registro
+   - Criticidade: calculada automaticamente
+   - Código: gerado automaticamente (ex: OS-2026-104)
+
+> **⚠️ Atenção:** A criticidade é calculada automaticamente pelo sistema com base na condição da máquina e na classificação do equipamento. Equipamentos marcados como **críticos** pelo administrador terão criticidade elevada mesmo com falhas menores.
+
+---
+
+### 2.2 Acompanhamento de Chamados
+
+**Tela:** `Usuario/U_Chamados.html`
+
+Nesta tela, o operador visualiza todas as OS que ele abriu e acompanha o progresso.
+
+#### Informações exibidas
+
+Para cada chamado, são exibidos:
+- **Código da OS** (ex: OS-2026-102)
+- **Equipamento** (ex: Prensa Hidráulica de Solado)
+- **Tipo de Falha** (ex: Elétrica)
+- **Criticidade** (Alta / Média / Baixa) com indicação visual por cor
+- **Status atual:**
+  - 🟡 **Aberta** — Aguardando técnico
+  - 🔵 **Em Andamento** — Técnico trabalhando
+  - 🟢 **Concluído** — Manutenção finalizada
+- **Data de abertura**
+- **Técnico responsável** (se já atribuído)
+
+---
+
+## 3. Perfil: Técnico de Manutenção
+
+O técnico é o profissional responsável pela execução dos reparos. Ele possui duas telas principais: a fila geral de chamados e o gerenciamento de suas OS.
+
+---
+
+### 3.1 Painel do Técnico (Fila de Chamados)
+
+**Tela:** `Tecnico/T_Painel.html`
+
+O painel exibe todas as Ordens de Serviço abertas na fábrica, organizadas por prioridade.
+
+#### Funcionalidades
+
+1. **Visualizar Fila Priorizada:**
+   - As OS são ordenadas automaticamente por criticidade (Alta → Média → Baixa).
+   - Cards de OS exibem: código, equipamento, setor, tipo de falha, criticidade, data e descrição resumida.
+
+2. **Assumir OS:**
+   - Clique no botão **"Assumir OS"** no card desejado.
+   - O sistema altera o status para **"Em Andamento"** e registra a data/hora de início.
+   - A OS passa a aparecer na tela "Minhas OS" do técnico.
+
+3. **Filtros disponíveis:**
+   - Por tipo de falha (Elétrica, Mecânica, etc.)
+   - Por setor (Costura, Montagem, etc.)
+   - Por criticidade (Alta, Média, Baixa)
+
+---
+
+### 3.2 Minhas Ordens de Serviço
+
+**Tela:** `Tecnico/T_MinhasOS.html`
+
+Painel exclusivo com as OS atribuídas ao técnico logado.
+
+#### Funcionalidades
+
+1. **Visualizar detalhes da OS:**
+   - Código, equipamento, tipo de falha, criticidade, data de abertura, descrição do problema.
+
+2. **Solicitar Material/Ferramenta:**
+   - Clique em **"Solicitar Material"**.
+   - Escolha entre:
+     - **Item Avulso** — Selecione o item do estoque individualmente.
+     - **Kit Completo** — Selecione um kit padrão pré-montado (ex: Kit Mecânica Avançada #01).
+   - A requisição é enviada ao almoxarife com status **"Pendente"**.
+
+3. **Finalizar Manutenção:**
+   - Preencha o campo **"Diagnóstico Técnico / Parecer"** com:
+     - Causa raiz identificada
+     - Ações realizadas
+     - Peças substituídas
+   - Clique em **"Encerrar Manutenção"**.
+   - O sistema:
+     - Altera o status da OS para **"Concluído"**
+     - Registra a data de fechamento
+     - Gera automaticamente um log no histórico da máquina
+
+> **⚠️ Importante:** Não é possível encerrar uma manutenção sem preencher o diagnóstico técnico (Regra de Negócio RN-02).
+
+---
+
+## 4. Perfil: Almoxarife (Estoque)
+
+O almoxarife é responsável pelo controle de peças, materiais e ferramentas utilizadas na manutenção.
+
+---
+
+### 4.1 Painel do Almoxarifado
+
+**Tela:** `Almoxarifado/Alm_Painel.html`
+
+Esta é a tela principal do almoxarife, concentrando todas as funcionalidades em um único painel com seções organizadas.
+
+#### Seção: Fila de Requisições
+
+Exibe as requisições de materiais feitas pelos técnicos, com status e detalhes:
+
+| Informação | Descrição |
+| :--- | :--- |
+| OS vinculada | Código da OS que originou a requisição |
+| Técnico solicitante | Nome do técnico que pediu o material |
+| Tipo | Item Avulso ou Kit Completo |
+| Item solicitado | Nome do item ou kit |
+| Status | Pendente → Liberado |
+
+**Ações disponíveis:**
+- **Baixar e Entregar:** Aprova a requisição. O sistema:
+  - Decrementa o estoque dos itens liberados
+  - Gera uma **cautela de retorno** (código #RET-XXX) para ferramentas
+  - Altera o status da requisição para "Liberado"
+
+#### Seção: Cautelas Ativas (Ferramentas em Campo)
+
+Lista todas as ferramentas emprestadas que ainda não foram devolvidas:
+
+| Informação | Descrição |
+| :--- | :--- |
+| Código de retorno | Identificador único da cautela (ex: #RET-849) |
+| Ferramenta/Item | Nome do item emprestado |
+| Técnico em campo | Nome do técnico que retirou |
+| Data da retirada | Quando o item foi liberado |
+| Status | "Em campo com técnico" / "Devolvido" |
+
+**Ações disponíveis:**
+- **Confirmar Recebimento (Devolução):**
+  - O almoxarife clica ao receber fisicamente a ferramenta.
+  - O sistema incrementa o estoque e marca a cautela como "Devolvido".
+
+#### Seção: Inventário e Alertas
+
+Visão completa do estoque de itens:
+
+- **Quantidade atual** e **quantidade mínima** de cada item
+- **Localização** no almoxarifado (ex: Prateleira A1, Gaveta 3)
+- **Alerta visual** (ícone/cor vermelha) para itens com estoque abaixo do mínimo
+- **Categoria:** Peça de Reposição, Ferramenta Avulsa, Kit Ferramentas
+
+#### Seção: Cadastro e Entrada de Itens
+
+- **Cadastrar novo item:** Permite registrar novos materiais no sistema com código, nome, categoria, localização e quantidades.
+- **Registrar entrada:** Registra novas entradas de estoque associando a nota fiscal de compra (chave NF-e).
+
+---
+
+## 5. Perfil: Administrador Geral
+
+O administrador possui visão gerencial completa e permissões para configurar o sistema.
+
+---
+
+### 5.1 Dashboard Administrativo
+
+**Tela:** `Administrador/Adm_Painel.html`
+
+Painel principal com indicadores consolidados da manutenção.
+
+#### Indicadores exibidos
+
+- **Total de OS** por status (Abertas, Em Andamento, Concluídas)
+- **Distribuição por criticidade** (Alta, Média, Baixa)
+- **OS por técnico** (carga de trabalho de cada profissional)
+- **OS por setor** (setores com mais demanda)
+
+#### Funcionalidades adicionais
+
+1. **Reatribuir Técnico:**
+   - No card de uma OS, o administrador pode alterar o técnico responsável diretamente (reatribuição inline).
+   - Útil para redistribuir carga ou designar especialista.
+
+2. **Filtros Avançados:**
+   - Por data (período de abertura)
+   - Por status (Aberta, Em Andamento, Concluída)
+   - Por técnico
+   - Por equipamento
+   - Por criticidade/prioridade
+
+---
+
+### 5.2 Gestão de Usuários
+
+**Tela:** `Administrador/Adm_Usuarios.html`
+
+CRUD completo de usuários do sistema.
+
+#### Operações
+
+| Operação | Descrição |
+| :--- | :--- |
+| **Criar** | Cadastra um novo usuário com nome, email, matrícula, senha, cargo (perfil) e status |
+| **Consultar** | Lista todos os usuários com filtro por cargo e status |
+| **Atualizar** | Permite editar nome, email, cargo e status de um usuário existente |
+| **Excluir/Inativar** | Altera o status do usuário para "Inativo" (exclusão lógica) |
+
+**Perfis de cargo disponíveis:**
+- Administrador
+- Técnico
+- Almoxarife
+- Operador
+
+---
+
+### 5.3 Histórico de Manutenções por Máquina
+
+**Tela:** `Administrador/Adm_Historico.html`
+
+Consulta cronológica de todas as intervenções realizadas em cada equipamento.
+
+#### Informações disponíveis por intervenção
+
+- Data e hora da manutenção
+- Tipo de falha (Elétrica, Mecânica, etc.)
+- Técnico responsável
+- Peças utilizadas
+- Diagnóstico técnico / relato da intervenção
+
+#### Utilidade
+
+- **Análise de falhas recorrentes:** Identificar máquinas que apresentam o mesmo tipo de problema repetidamente.
+- **Planejamento de manutenção preventiva:** Usar o histórico para antecipar intervenções.
+- **Auditoria:** Rastrear todas as ações realizadas em um equipamento específico.
+
+---
+
+### 5.4 Gestão de Kits de Ferramentas Padrão
+
+**Tela:** `Administrador/Adm_Kits.html`
+
+Gerenciamento de conjuntos pré-montados de ferramentas utilizados pelos técnicos.
+
+#### Funcionalidades
+
+- **Visualizar kits existentes:** Lista com nome, descrição, máquina vinculada e status.
+- **Criar novo kit:** Define um nome, descrição, e seleciona os itens do estoque que compõem o kit com as quantidades necessárias.
+- **Editar composição:** Adicionar ou remover itens de um kit existente.
+
+#### Exemplos de kits padrão
+
+| Kit | Composição | Máquina Vinculada |
+| :--- | :--- | :--- |
+| Kit Mecânica Avançada #01 | Jogo Chaves Allen, Chave Inglesa 10", Martelo de Retrocesso | Prensa MQ-02 |
+| Kit Mecânica Avançada #02 | Jogo Chaves Allen, Chave Inglesa 10", Alicate de Pressão | Prensa MQ-02 |
+| Kit Calibração Elétrica Flash | Multímetro Fluke 179, Alicate Amperímetro, Chaves Isoladas | Injetora MQ-09 |
+
+---
+
+## Dicas Gerais de Uso
+
+> **💡 Dica 1:** O sistema funciona 100% offline. Todos os dados são salvos no navegador (LocalStorage). Limpar os dados do navegador irá apagar todas as informações do sistema.
+
+> **💡 Dica 2:** Ao acessar o sistema pela primeira vez, os dados de demonstração (usuários, equipamentos, OS de exemplo) são carregados automaticamente.
+
+> **💡 Dica 3:** Utilize os filtros disponíveis em cada tela para localizar rapidamente a informação desejada.
+
+> **⚠️ Atenção:** Este sistema foi desenvolvido como protótipo acadêmico. Em um ambiente de produção, recomenda-se a migração para o banco de dados PostgreSQL (scripts SQL já disponíveis na pasta `database/`).
+
+<div style="page-break-after: always;"></div>
+<br>
+
+---
+
+# 🏗️ Arquitetura e Dados
+
+## Sistema de Gerenciamento de Manutenção (SGM)
+
+Este documento descreve a arquitetura técnica do SGM, o modelo de persistência (dual: LocalStorage e PostgreSQL), a estrutura do banco de dados e o fluxograma completo de processos.
+
+---
+
+## 1. Visão Geral da Arquitetura
+
+O SGM adota uma arquitetura de **aplicação web estática (client-side)** com persistência dual:
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        NAVEGADOR WEB                                │
+│                                                                     │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────────────────┐  │
+│  │  login.html  │  │  Telas por   │  │      mockDb.js           │  │
+│  │  login.css   │  │  Perfil      │  │  (Camada de Dados)       │  │
+│  │  login.js    │  │  (.html/.css) │  │                          │  │
+│  └──────────────┘  └──────┬───────┘  │  • CRUD genérico         │  │
+│                           │          │  • Normalização           │  │
+│                           │          │  • Regras de negócio      │  │
+│                           ▼          │  • Seed de dados iniciais │  │
+│                    ┌──────────────┐  └────────────┬───────────────┘  │
+│                    │  JavaScript  │               │                  │
+│                    │  por tela    │◀──────────────┘                  │
+│                    │  (.js)       │                                  │
+│                    └──────┬───────┘                                  │
+│                           │                                         │
+│                           ▼                                         │
+│                    ┌──────────────┐                                  │
+│                    │ LocalStorage │  ← Persistência offline          │
+│                    │ (sgm_*)     │                                  │
+│                    └──────────────┘                                  │
+└─────────────────────────────────────────────────────────────────────┘
+
+                    ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+                    Alternativa Produção
+                    ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     DOCKER (docker-compose.yml)                     │
+│                                                                     │
+│  ┌─────────────────────┐       ┌─────────────────────┐             │
+│  │  PostgreSQL 15       │       │  pgAdmin 4           │             │
+│  │  (porta 5432)        │◀─────│  (porta 8080)        │             │
+│  │                      │       │                      │             │
+│  │  DB: pi_primeiro_    │       │  Interface web para  │             │
+│  │      semestre        │       │  administração SQL   │             │
+│  │                      │       │                      │             │
+│  │  Scripts:            │       └─────────────────────┘             │
+│  │  • create_table.sql  │                                           │
+│  │  • views.sql         │                                           │
+│  └─────────────────────┘                                           │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+### 1.1 Por que arquitetura dual?
+
+| Modo | Quando Usar | Vantagem |
+| :--- | :--- | :--- |
+| **LocalStorage (Simulação)** | Desenvolvimento, demonstrações, chão de fábrica sem servidor | Funciona 100% offline, sem instalação |
+| **PostgreSQL (Produção)** | Ambiente de produção com servidor dedicado | Integridade referencial real, multi-usuário, consultas complexas |
+
+---
+
+## 2. Camada de Dados: mockDb.js
+
+O arquivo `mockDb.js` é o **coração da persistência local** do sistema. Ele simula um banco de dados relacional usando o `LocalStorage` do navegador.
+
+### 2.1 Chaves de Armazenamento
+
+Todas as tabelas utilizam o prefixo `sgm_` para evitar conflitos com outros dados do navegador:
+
+| Chave LocalStorage | Tabela Equivalente (PostgreSQL) | Descrição |
+| :--- | :--- | :--- |
+| `sgm_usuarios` | `usuarios` | Cadastro de todos os usuários do sistema |
+| `sgm_equipamentos` | `equipamentos` | Ativos industriais monitorados |
+| `sgm_itens_almoxarifado` | `itens_almoxarifado` | Estoque de peças e ferramentas |
+| `sgm_kits_padrao` | `kits_padrao` | Kits pré-montados de ferramentas |
+| `sgm_ordens_servico` | `ordens_servico` | Ordens de Serviço de manutenção |
+| `sgm_requisicoes_materiais` | `requisicoes_materiais` | Solicitações de materiais/ferramentas |
+| `sgm_controle_ferramental` | `controle_ferramental` | Cautelas de empréstimos de ferramentas |
+| `sgm_historico_maquinas` | — (gerado a partir de logs) | Histórico cronológico por equipamento |
+| `sgm_logged_user` | — (sessão) | Usuário autenticado na sessão atual |
+
+### 2.2 Funcionalidades Principais
+
+| Função | Descrição |
+| :--- | :--- |
+| `init()` | Inicializa o banco com dados padrão (seed) se estiver vazio |
+| `migrate()` | Normaliza todos os registros existentes para o esquema mais recente |
+| `normalizarUsuario()` | Garante campos obrigatórios em registros de usuários |
+| `normalizarEquipamento()` | Padroniza campos como `status_operacional` e `critico` |
+| `normalizarCriticidade()` | Calcula a criticidade da OS com base na condição e no equipamento |
+| `normalizarRequisicao()` | Garante estrutura consistente dos itens solicitados |
+| `getUsuarios()` / `setLoggedUser()` | Leitura/escrita de sessão e dados de usuários |
+
+### 2.3 Dados Iniciais (Seed)
+
+Ao acessar o sistema pela primeira vez, o `mockDb.init()` carrega automaticamente:
+
+| Entidade | Quantidade | Exemplos |
+| :--- | :--- | :--- |
+| Usuários | 4 | Admin SGM, Carlos Silva (Técnico), Marcos Souza (Almoxarife), Wanderillo (Operador) |
+| Equipamentos | 6 | Máquina de Costura (MQ-01), Prensa Hidráulica (MQ-02), Chanfradora (MQ-03), etc. |
+| Itens de Estoque | 30+ | Ferramentas avulsas (chaves, alicates, furadeira) e peças de reposição (rolamentos, correias, sensores) |
+| Kits Padrão | 3 | Kit Mecânica Avançada #01/#02, Kit Calibração Elétrica Flash |
+| Ordens de Serviço | 3 | OS-2026-102 (Em Andamento), OS-2026-099 (Aberta), OS-2026-101 (Aberta) |
+| Requisições | 2 | Kit para OS-102, Multímetro para OS-102 |
+| Cautelas | 1 | Kit Mecânica #02 em campo com Carlos Silva |
+
+---
+
+## 3. Banco de Dados PostgreSQL
+
+### 3.1 Informações Gerais
+
+| Atributo | Valor |
+| :--- | :--- |
+| **SGBD** | PostgreSQL 15 (Alpine) |
+| **Modelo** | Relacional |
+| **Normalização** | Até a 3ª Forma Normal (3FN) |
+| **Quantidade de Tabelas** | 12 |
+| **Nome do Banco** | `pi_primeiro_semestre` |
+
+### 3.2 Modelo Entidade-Relacionamento
+
+```mermaid
+erDiagram
+    USUARIOS ||--o{ ORDENS_SERVICO : "solicita (solicitante_id)"
+    USUARIOS ||--o{ ORDENS_SERVICO : "atende (tecnico_id)"
+    USUARIOS ||--o{ REQUISICOES_MATERIAIS : "solicita"
+    USUARIOS ||--o{ CONTROLE_FERRAMENTAL : "retira"
+    USUARIOS ||--o{ CONTROLE_FERRAMENTAL : "recebe como almoxarife"
+    USUARIOS ||--o{ ENTRADAS_ESTOQUE : "registra"
+
+    EQUIPAMENTOS ||--o{ ORDENS_SERVICO : "possui"
+
+    ORDENS_SERVICO ||--o{ REQUISICOES_MATERIAIS : "gera"
+
+    REQUISICOES_MATERIAIS ||--o{ ITENS_REQUISICAO : "contém"
+    REQUISICOES_MATERIAIS ||--o{ CONTROLE_FERRAMENTAL : "origina"
+
+    ITENS_ALMOXARIFADO ||--o{ ITENS_REQUISICAO : "referencia"
+    ITENS_ALMOXARIFADO ||--o{ CONTROLE_FERRAMENTAL : "empresta"
+    ITENS_ALMOXARIFADO ||--o{ ITENS_COMPOSICAO_KIT : "compõe"
+    ITENS_ALMOXARIFADO ||--o{ ITENS_ENTRADA_ESTOQUE : "recebe"
+
+    KITS_PADRAO ||--o{ ITENS_COMPOSICAO_KIT : "formado por"
+
+    ENTRADAS_ESTOQUE ||--o{ ITENS_ENTRADA_ESTOQUE : "registra itens"
+
+    USUARIOS {
+        int id PK
+        varchar nome
+        varchar email
+        varchar senha
+        varchar cargo
+        varchar status_usuario
+        timestamp data_cadastro
+    }
+
+    EQUIPAMENTOS {
+        varchar tag PK
+        varchar nome
+        varchar setor
+        boolean critico
+        varchar status_equipamento
+    }
+
+    MAQUINAS {
+        varchar codigo PK
+        varchar nome
+        boolean ativa
+        timestamp data_cadastro
+    }
+
+    ORDENS_SERVICO {
+        int id PK
+        varchar codigo_os
+        varchar equipamento_tag FK
+        varchar tipo_falha
+        text descricao_problema
+        int solicitante_id FK
+        int tecnico_id FK
+        varchar status_os
+        timestamp data_abertura
+        timestamp data_inicio_manutencao
+        timestamp data_fechamento
+        text diagnostico_tecnico
+    }
+
+    REQUISICOES_MATERIAIS {
+        int id PK
+        int os_id FK
+        int tecnico_id FK
+        varchar status_requisicao
+        timestamp data_solicitacao
+    }
+
+    ITENS_REQUISICAO {
+        int id PK
+        int requisicao_id FK
+        varchar item_codigo FK
+        int quantidade_solicitada
+        varchar tipo_solicitacao
+    }
+
+    ITENS_ALMOXARIFADO {
+        varchar codigo PK
+        varchar nome
+        varchar categoria
+        int qtd_atual
+        int qtd_minima
+        varchar localizacao
+        timestamp data_atualizacao
+    }
+
+    CONTROLE_FERRAMENTAL {
+        int id PK
+        varchar codigo_retorno
+        int requisicao_id FK
+        int tecnico_id FK
+        varchar item_codigo FK
+        varchar status_ativo
+        timestamp data_retirada
+        timestamp data_devolucao
+        int almoxarife_id FK
+    }
+
+    KITS_PADRAO {
+        int id PK
+        varchar nome_kit
+        text descricao
+    }
+
+    ITENS_COMPOSICAO_KIT {
+        int id PK
+        int kit_id FK
+        varchar item_codigo FK
+        int quantidade_necessaria
+    }
+
+    ENTRADAS_ESTOQUE {
+        int id PK
+        varchar tipo_entrada
+        varchar chave_nfe
+        timestamp data_entrada
+        int almoxarife_id FK
+    }
+
+    ITENS_ENTRADA_ESTOQUE {
+        int id PK
+        int entrada_id FK
+        varchar item_codigo FK
+        int quantidade
+    }
+```
+
+### 3.3 Relacionamentos Principais
+
+| Origem | Destino | Cardinalidade | Descrição |
+| :--- | :--- | :---: | :--- |
+| `usuarios` | `ordens_servico` | 1:N | Um usuário pode abrir ou atender várias OS |
+| `equipamentos` | `ordens_servico` | 1:N | Um equipamento pode ter várias intervenções |
+| `ordens_servico` | `requisicoes_materiais` | 1:N | Uma OS pode gerar várias requisições |
+| `requisicoes_materiais` | `itens_requisicao` | 1:N | Uma requisição pode ter vários itens |
+| `kits_padrao` | `itens_composicao_kit` | 1:N | Um kit é composto por vários itens |
+| `entradas_estoque` | `itens_entrada_estoque` | 1:N | Uma entrada pode conter vários itens |
+| `requisicoes_materiais` | `controle_ferramental` | 1:N | Uma requisição pode gerar várias cautelas |
+
+### 3.4 Views Analíticas
+
+O banco PostgreSQL possui quatro views pré-definidas para consultas gerenciais:
+
+| View | Finalidade |
+| :--- | :--- |
+| `view_painel_geral_os` | Relatório unificado de todas as OS com nomes de equipamento, solicitante e técnico (substituindo IDs) |
+| `view_alerta_reposicao_estoque` | Lista automatizada de itens com estoque abaixo do mínimo, calculando a necessidade de compra |
+| `view_ranking_defeitos_equipamentos` | Ranking de máquinas por total de falhas, identificando equipamentos que precisam de manutenção preventiva |
+| `view_ferramentas_atrasadas_tecnico` | Auditoria de ferramentas em campo há mais de 48 horas sem devolução |
+
+---
+
+## 4. Fluxograma de Processos
+
+O fluxo completo de uma Ordem de Serviço envolve quatro atores e passa por etapas de registro, execução, suprimentos e auditoria:
+
+```mermaid
+flowchart TD
+    classDef operator fill:#EBF8FF,stroke:#3182CE,stroke-width:2px,color:#2B6CB0;
+    classDef tech fill:#F0FFF4,stroke:#38A169,stroke-width:2px,color:#276749;
+    classDef warehouse fill:#FFFAF0,stroke:#DD6B20,stroke-width:2px,color:#7B341E;
+    classDef system fill:#EDF2F7,stroke:#4A5568,stroke-width:2px,color:#2D3748;
+    classDef admin fill:#FAF5FF,stroke:#805AD5,stroke-width:2px,color:#553C9A;
+
+    subgraph OPERATOR ["Operador (Chão de Fábrica)"]
+        A[Início: Identifica falha na máquina]
+        B[Acessa U_AberturaOS.html]
+        C[Preenche Ativo, Setor, Falha e Condição]
+        D{Condição da Máquina?}
+    end
+
+    subgraph SYSTEM ["Processamento (mockDb.js / LocalStorage)"]
+        E1[Define Criticidade: Alta / Crítica]
+        E2[Define Criticidade: Média / Alerta]
+        F[Salva OS com status 'Aberta' em sgm_ordens_servico]
+    end
+
+    subgraph TECH ["Técnico de Manutenção"]
+        G[Acessa T_Painel.html]
+        H[Visualiza Fila de OS priorizada]
+        I[Clica em 'Assumir OS']
+        J[Status da OS muda para 'Em Andamento']
+        K[Acessa T_MinhasOS.html]
+        L{Necessita de Material / Ferramenta?}
+        M[Cria Requisição em sgm_requisicoes_materiais]
+        N[Preenche parecer e clica em 'Encerrar Manutenção']
+    end
+
+    subgraph WAREHOUSE ["Almoxarifado (Estoque)"]
+        O[Acessa Alm_Painel.html - Fila de Requisições]
+        P{Tem estoque disponível?}
+        Q1[Baixar e Entregar: Decrementa estoque]
+        Q2[Gera Cautela ativa em sgm_controle_ferramental]
+        R[Itens liberados para o Técnico]
+        S[Acessa Fila de Devoluções / Cautelas]
+        T[Recebe ferramentas físicas e clica em 'Confirmar Recebimento']
+        U[Atualiza estoque + Marca Cautela como 'Devolvido']
+    end
+
+    subgraph ADMIN ["Administrador / Relatórios"]
+        V[Status da OS muda para 'Concluído']
+        W[Gera Log automático na tabela sgm_historico_maquinas]
+        X[Acessa Adm_Historico.html para Auditoria e Indicadores]
+    end
+
+    A --> B --> C --> D
+    D -- Parada Total --> E1
+    D -- Funcionando com Restrição --> E2
+    E1 & E2 --> F
+    F --> G --> H --> I
+    I --> J --> K
+    K --> L
+    L -- Sim --> M
+    M --> O
+    O --> P
+    P -- Sim --> Q1 & Q2
+    P -- Não --> M
+    Q1 & Q2 --> R --> N
+    L -- Não --> N
+    N --> S
+    S --> T --> U --> V
+    V --> W --> X
+
+    class A,B,C,D operator;
+    class E1,E2,F,J,V,W system;
+    class G,H,I,K,L,M,N tech;
+    class O,P,Q1,Q2,R,S,T,U warehouse;
+    class X admin;
+```
+
+---
+
+## 5. Estrutura de Arquivos por Módulo
+
+### 5.1 Telas do Front-End
+
+| Módulo | Arquivo HTML | Arquivo CSS | Arquivo JS | Descrição |
+| :--- | :--- | :--- | :--- | :--- |
+| **Login** | login.html | login.css | login.js | Autenticação e seleção de perfil |
+| **Operador** | U_AberturaOS.html | U_AberturaOS.css | U_AberturaOS.js | Abertura de OS |
+| | U_Chamados.html | U_Chamados.css | U_Chamados.js | Acompanhamento de chamados |
+| **Técnico** | T_Painel.html | T_Painel.css | T_Painel.js | Fila geral de chamados |
+| | T_MinhasOS.html | T_MinhasOS.css | T_MinhasOS.js | OS atribuídas ao técnico |
+| **Almoxarifado** | Alm_Painel.html | Alm_Painel.css | Alm_Painel.js | Painel completo do almoxarife |
+| **Administrador** | Adm_Painel.html | Adm_Painel.css | Adm_Painel.js | Dashboard administrativo |
+| | Adm_Usuarios.html | Adm_Usuarios.css | Adm_Usuarios.js | CRUD de usuários |
+| | Adm_Historico.html | Adm_Historico.css | Adm_Historico.js | Histórico por máquina |
+| | Adm_Kits.html | Adm_Kits.css | Adm_Kits.js | Gestão de kits |
+
+### 5.2 Banco de Dados
+
+| Arquivo | Descrição |
+| :--- | :--- |
+| `database/create_table.sql` | Script DDL com CREATE TABLE de todas as 12 tabelas e suas constraints |
+| `database/views.sql` | 4 views analíticas (painel geral, alerta reposição, ranking defeitos, ferramentas atrasadas) |
+| `database/docker-compose.yml` | Orquestração de containers PostgreSQL 15 + pgAdmin 4 |
+| `database/Documentacao-Banco.md` | Documentação completa do dicionário de dados |
+
+---
+
+## 6. Considerações Técnicas
+
+### 6.1 Trade-offs da Arquitetura
+
+| Decisão | Justificativa |
+| :--- | :--- |
+| **HTML/CSS/JS puro (sem framework)** | Simplicidade de deploy, sem dependências externas, compatível com infra limitada da fábrica |
+| **LocalStorage como DB primário** | Funciona 100% offline, sem servidor, ideal para demonstração e ambientes sem rede |
+| **PostgreSQL como alternativa** | Integridade referencial real, suporte a consultas complexas, escalável para produção |
+| **Separação de telas por perfil** | Isolamento de responsabilidades, facilita controle de acesso e manutenção do código |
+| **mockDb.js centralizado** | Única fonte de verdade para lógica de dados, facilita migração futura para API/backend |
+
+### 6.2 Limitações Conhecidas
+
+- **LocalStorage:** Limite de ~5MB por domínio; sem suporte a consultas SQL reais; dados vinculados ao navegador/dispositivo específico.
+- **Sem backend:** Não há API REST; a lógica de negócio está toda no client-side, o que impede uso multi-dispositivo simultâneo com sincronização.
+- **Sem autenticação segura:** Senhas armazenadas em texto plano no LocalStorage (aceitável apenas para protótipo acadêmico).
+
+<div style="page-break-after: always;"></div>
+<br>
+
+---
+
+# 🔧 Guia de Instalação
+
+## Sistema de Gerenciamento de Manutenção (SGM) — Central de Manutenção 4.0
+
+Este guia explica como configurar o ambiente de desenvolvimento e execução do SGM, cobrindo tanto o modo offline (LocalStorage) quanto o modo com banco de dados PostgreSQL via Docker.
+
+---
+
+## Sumário
+
+- [1. Pré-requisitos](#1-pré-requisitos-1)
+- [2. Clonando o Repositório](#2-clonando-o-repositório-1)
+- [3. Modo Offline (LocalStorage)](#3-modo-offline-localstorage-1)
+- [4. Modo com Banco de Dados (Docker + PostgreSQL)](#4-modo-com-banco-de-dados-docker--postgresql-1)
+- [5. Credenciais de Teste](#5-credenciais-de-teste-1)
+- [6. Estrutura de Pastas](#6-estrutura-de-pastas-1)
+- [7. Solução de Problemas](#7-solução-de-problemas-1)
+
+---
+
+## 1. Pré-requisitos
+
+### Para o Modo Offline (mínimo)
+
+| Requisito | Versão Mínima |
+| :--- | :--- |
+| Navegador Web Moderno | Chrome 100+, Firefox 100+, ou Edge 100+ |
+| Git | 2.30+ (para clonar o repositório) |
+
+### Para o Modo com Banco de Dados (completo)
+
+| Requisito | Versão Mínima | Link para Download |
+| :--- | :--- | :--- |
+| Docker Desktop | 4.0+ | [docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop) |
+| Docker Compose | 2.0+ (incluído no Docker Desktop) | — |
+| Git | 2.30+ | [git-scm.com](https://git-scm.com/) |
+
+---
+
+## 2. Clonando o Repositório
+
+Abra o terminal e execute:
+
+```bash
+git clone https://github.com/gabrielcamargogsilva/Projeto-Integrador-1Sem.git
+cd Projeto-Integrador-1Sem
+```
+
+---
+
+## 3. Modo Offline (LocalStorage)
+
+Este é o modo mais simples. Não requer instalação de servidor, banco de dados ou qualquer dependência adicional.
+
+### Passo a passo
+
+1. **Navegue até a pasta do front-end:**
+   ```bash
+   cd "front end"
+   ```
+
+2. **Abra o arquivo `login.html` no navegador:**
+
+   **Opção A — Arrastar e soltar:**
+   - Localize o arquivo `login.html` no explorador de arquivos.
+   - Arraste-o para a janela do navegador.
+
+   **Opção B — Via terminal (Windows):**
+   ```bash
+   start login.html
+   ```
+
+   **Opção C — Via terminal (Linux/Mac):**
+   ```bash
+   open login.html    # macOS
+   xdg-open login.html  # Linux
+   ```
+
+3. **O sistema inicializa automaticamente:**
+   - Na primeira execução, o `mockDb.js` cria os dados de demonstração no LocalStorage.
+   - Selecione um perfil de acesso e insira as credenciais de teste (veja a [seção 5](#5-credenciais-de-teste-1)).
+
+### Como funciona
+
+- Todos os dados são persistidos no **LocalStorage** do navegador.
+- Os dados sobrevivem ao fechamento e reabertura do navegador.
+- ⚠️ **Limpar dados do navegador** (Ctrl+Shift+Del → "Dados de sites") irá **apagar todos os dados** do SGM.
+
+### Resetar dados de demonstração
+
+Se precisar voltar ao estado inicial (dados de fábrica):
+
+1. Abra o **Console do Navegador** (F12 → Aba Console).
+2. Execute:
+   ```javascript
+   localStorage.clear();
+   location.reload();
+   ```
+3. O sistema recarregará com os dados originais de demonstração.
+
+---
+
+## 4. Modo com Banco de Dados (Docker + PostgreSQL)
+
+Este modo utiliza um banco PostgreSQL real, ideal para ambientes de produção ou testes mais robustos.
+
+### 4.1 Subindo os Containers
+
+1. **Navegue até a pasta do banco de dados:**
+   ```bash
+   cd database
+   ```
+
+2. **Suba os containers com Docker Compose:**
+   ```bash
+   docker-compose up -d
+   ```
+
+3. **Verifique se os containers estão rodando:**
+   ```bash
+   docker ps
+   ```
+
+   Você deve ver dois containers:
+   | Container | Porta | Descrição |
+   | :--- | :--- | :--- |
+   | `dilly_sports` | 5432 | PostgreSQL 15 |
+   | `meu_pgadmin` | 8080 | pgAdmin 4 (interface web) |
+
+### 4.2 Acessando o pgAdmin
+
+1. Abra o navegador e acesse: **http://localhost:8080**
+
+2. Faça login com as credenciais:
+   | Campo | Valor |
+   | :--- | :--- |
+   | Email | `admin@admin.com` |
+   | Senha | `senha_segura` |
+
+3. **Registre o servidor PostgreSQL no pgAdmin:**
+   - Clique em **"Add New Server"**
+   - Aba **General:** Nome = `SGM Dilly Sports`
+   - Aba **Connection:**
+     | Campo | Valor |
+     | :--- | :--- |
+     | Host name/address | `postgres-db` |
+     | Port | `5432` |
+     | Maintenance database | `pi_primeiro_semestre` |
+     | Username | `admin` |
+     | Password | `senha_segura` |
+   - Clique em **Save**
+
+### 4.3 Executando os Scripts SQL
+
+1. No pgAdmin, expanda a árvore: **SGM Dilly Sports → Databases → pi_primeiro_semestre**
+
+2. Clique com o botão direito em **pi_primeiro_semestre** → **Query Tool**
+
+3. **Execute o script de criação das tabelas:**
+   - Abra o arquivo `database/create_table.sql`
+   - Copie todo o conteúdo e cole no Query Tool
+   - Clique em **▶ Execute** (ou pressione F5)
+
+4. **Execute o script de criação das views:**
+   - Abra o arquivo `database/views.sql`
+   - Copie o conteúdo e cole no Query Tool
+   - Execute (F5)
+
+5. **Verifique a criação:**
+   - Expanda **Schemas → public → Tables** — devem aparecer 12 tabelas
+   - Expanda **Schemas → public → Views** — devem aparecer 4 views
+
+### 4.4 Parando os Containers
+
+```bash
+cd database
+docker-compose down
+```
+
+Para parar **e remover os volumes** (dados):
+```bash
+docker-compose down -v
+```
+
+---
+
+## 5. Credenciais de Teste
+
+### Front-End (LocalStorage)
+
+| Perfil | Nome | Matrícula | Email | Senha |
+| :--- | :--- | :--- | :--- | :--- |
+| **Administrador** | Admin SGM | 1001 | admin@fabrica.com | `123456` |
+| **Técnico** | Carlos Silva | 2001 | carlos@fabrica.com | `senha123` |
+| **Almoxarife** | Marcos Souza | 3001 | marcos@fabrica.com | `senha123` |
+| **Operador** | Wanderillo de Castro | 4001 | wanderillo@fabrica.com | `senha123` |
+
+> **Nota:** No login, você pode usar a **matrícula**, o **email** ou o **nome** como identificador.
+
+### PostgreSQL (Docker)
+
+| Serviço | Usuário | Senha |
+| :--- | :--- | :--- |
+| PostgreSQL | `admin` | `senha_segura` |
+| pgAdmin | `admin@admin.com` | `senha_segura` |
+
+---
+
+## 6. Estrutura de Pastas
+
+```
+Projeto-Integrador-1Sem/
+│
+├── front end/              ← Abrir login.html aqui
+│   ├── login.html          ← Ponto de entrada da aplicação
+│   ├── mockDb.js           ← Banco simulado (LocalStorage)
+│   ├── Administrador/      ← Telas do admin
+│   ├── Tecnico/            ← Telas do técnico
+│   ├── Almoxarifado/       ← Telas do almoxarife
+│   └── Usuario/            ← Telas do operador
+│
+├── database/               ← Configuração do PostgreSQL
+│   ├── docker-compose.yml  ← Docker Compose
+│   ├── create_table.sql    ← DDL (12 tabelas)
+│   └── views.sql           ← Views analíticas (4)
+│
+├── docs/                   ← Documentação
+│   ├── PRD.md
+│   ├── Levantamento_Requisitos.md
+│   └── wiki/
+│       ├── Home.md
+│       ├── Manual_do_Usuario.md
+│       ├── Arquitetura_e_Dados.md
+│       └── Guia_de_Instalacao.md
+│
+├── diagramaCasoUso/        ← Diagramas UML
+├── prototipo/              ← Capturas de tela
+└── README.md               ← Página principal do projeto
+```
+
+---
+
+## 7. Solução de Problemas
+
+### "Credenciais incorretas" ao fazer login
+
+- Verifique se está usando a matrícula, email ou nome **exatamente** como cadastrado.
+- As senhas são sensíveis a maiúsculas/minúsculas.
+- Certifique-se de ter selecionado o **perfil correto** na tela inicial (ex: selecionar "Técnico" e usar credenciais de Técnico).
+
+### Dados desapareceram após limpar o navegador
+
+- O modo offline armazena tudo no LocalStorage. Limpar dados do navegador remove os dados do SGM.
+- **Solução:** Recarregue a página — os dados de demonstração serão recriados automaticamente.
+
+### Docker Compose não sobe
+
+- Verifique se o Docker Desktop está **rodando**.
+- Verifique se a porta **5432** não está em uso por outro PostgreSQL:
+  ```bash
+  # Windows
+  netstat -ano | findstr :5432
+  
+  # Linux/Mac
+  lsof -i :5432
+  ```
+- Verifique se a porta **8080** não está em uso:
+  ```bash
+  # Windows
+  netstat -ano | findstr :8080
+  ```
+
+### pgAdmin não conecta ao PostgreSQL
+
+- Use `postgres-db` (nome do serviço no Docker Compose) como hostname, **não** `localhost`.
+- Se estiver acessando fora do Docker, use `localhost` com a porta `5432`.
+
+### Telas não carregam dados
+
+- Abra o Console do navegador (F12) e verifique erros JavaScript.
+- Certifique-se de que o `mockDb.js` está sendo carregado corretamente (verifique o `<script>` no HTML).
+- Tente recarregar com Ctrl+Shift+R (ignora cache).
+
+---
+
+## Links Úteis
+
+| Recurso | Link |
+| :--- | :--- |
+| Repositório do Projeto | [GitHub](https://github.com/gabrielcamargogsilva/Projeto-Integrador-1Sem) |
+| Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop) |
+| PostgreSQL Docs | [postgresql.org/docs](https://www.postgresql.org/docs/) |
+| pgAdmin Docs | [pgadmin.org/docs](https://www.pgadmin.org/docs/) |
